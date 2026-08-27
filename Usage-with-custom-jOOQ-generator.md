@@ -9,7 +9,7 @@ dependencies {
 If you want to keep it in the same project, you can create a new source set, and then use it preferably _instead of_ the `jooqCodegen`:
 
 ```kotlin
-val jooqCodegen by sourceSets.registering
+val jooqCodegen = sourceSets.register("jooqCodegen")
 // Put your code in src/jooqCodegen/java
 
 dependencies {
